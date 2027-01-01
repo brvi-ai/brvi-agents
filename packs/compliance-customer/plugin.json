@@ -1,0 +1,9 @@
+{
+  "name": "brvi-compliance-customer",
+  "version": "1.0.0",
+  "description": "Governed, RLS-scoped compliance monitoring and private-LLM drafting envelope for Antigravity.",
+  "rules": ["./rules/compliance-governance.md"],
+  "agents": "./agents/",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

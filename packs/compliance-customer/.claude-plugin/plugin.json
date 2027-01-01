@@ -1,0 +1,11 @@
+{
+  "name": "brvi-compliance-customer",
+  "version": "1.0.0",
+  "description": "Autonomous compliance control monitor, regulatory tracker, vendor risk triage, and private-LLM draft envelope for BRVI Compliance.",
+  "author": {
+    "name": "BRVI"
+  },
+  "agents": "./agents/",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

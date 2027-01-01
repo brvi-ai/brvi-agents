@@ -1,0 +1,9 @@
+{
+  "name": "brvi-edgar-customer",
+  "version": "1.0.0",
+  "description": "Autonomous SEC EDGAR analyst and alert manager envelope for Antigravity.",
+  "rules": ["./rules/grounding-and-safety.md"],
+  "agents": "./agents/",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

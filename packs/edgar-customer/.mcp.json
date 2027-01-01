@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brvi-edgar": {
+      "type": "http",
+      "url": "https://edgar.brvi.in/mcp"
+    }
+  }
+}

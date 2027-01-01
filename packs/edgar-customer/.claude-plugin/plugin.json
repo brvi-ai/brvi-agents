@@ -1,0 +1,11 @@
+{
+  "name": "brvi-edgar-customer",
+  "version": "1.0.0",
+  "description": "Autonomous SEC EDGAR analyst, signal watcher, federal contract tracker, and HITL alert manager for BRVI EDGAR.",
+  "author": {
+    "name": "BRVI"
+  },
+  "agents": "./agents/",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

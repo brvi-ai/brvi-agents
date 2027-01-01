@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brvi-compliance": {
+      "type": "http",
+      "url": "https://compliance.brvi.in/mcp"
+    }
+  }
+}
